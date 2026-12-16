@@ -1,0 +1,15 @@
+# {{title}}
+
+Suite source and selection: {{source}}
+
+| Group | Shortcut | Original skill | Purpose | Requires |
+|---|---|---|---|---|
+{{rows}}
+
+## Recommendation cues
+
+{{cues}}
+
+## Installation guidance
+
+{{hints}}

@@ -1,0 +1,19 @@
+# Routing
+
+Use the map as the suite inventory. Resolve names using the host inventory and project before user skill directories, including .agents/skills and .claude/skills. Respect disabled skills and host restrictions. Check source metadata when available. If origins conflict, clarify before routing. Never invoke this menu recursively.
+
+## No arguments
+
+Recommend two or three available shortcuts with short reasons based on the conversation and project evidence. Offer fewer if needed. List grouped shortcuts and purposes, omitting rows marked —. Mark unavailable commands. Include help (workflow advice) and all (full inventory). Wait without executing a skill.
+
+## Direct requests
+
+Match the longest exact leading shortcut or original name at a whitespace boundary or end of input. Include helpers. Reserve help and all as built-ins, using mapped run aliases for conflicting originals.
+
+- help explains options or suggests a workflow without executing it.
+- all lists every mapped member once with its original name, shortcuts and availability, including helpers. For a whole repository, also include installed additions verified by matching source and scope in the host inventory or skills lockfiles. Label incomplete discovery. Never expand an explicit selection.
+- For unknown or ambiguous input, suggest close matches and wait.
+
+Check the target and required dependencies first. If unavailable, name what is missing and offer verified installation guidance where available. Never install automatically or substitute another skill.
+
+Invoke the installed target in this turn through the host's skill mechanism or, where permitted, read its SKILL.md and follow it relative to its own directory. Preserve all remaining input including flags, quotes and file references as user input, never shell code. Retain conversation context and all target permission and confirmation requirements. Do not introduce another menu.

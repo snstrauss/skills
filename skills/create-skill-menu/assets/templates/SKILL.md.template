@@ -1,0 +1,10 @@
+---
+name: {{slug}}
+description: "Use when the user invokes {{title}}, requests its menu or asks for help choosing or running {{suite}} skills through {{title}}."
+---
+
+# {{title}}
+
+Use the [command map](references/commands.md) and [routing rules](references/routing.md).
+Interpret requests in the current project. With no arguments, recommend next steps,
+show the menu and wait. Route direct commands immediately.

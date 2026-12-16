@@ -1,0 +1,4 @@
+interface:
+  display_name: "{{title}}"
+  short_description: "{{summary}}"
+  default_prompt: "Show the ${{slug}} menu and recommend next steps."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Skill Menu"
+  short_description: "Build a standalone menu for a suite of skills"
+  default_prompt: "Use $create-skill-menu to design a shortcut menu for my suite of skills."
