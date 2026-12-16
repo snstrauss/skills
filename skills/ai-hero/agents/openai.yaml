@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Hero"
+  short_description: "Choose and run Matt Pocock’s skills"
+  default_prompt: "Show the $ai-hero menu and recommend next steps."
